@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics -->
+<script>
+(function () {
+  var host = window.location.hostname;
+  if ((host !== "ameticapital.com" && host !== "www.ameticapital.com") || navigator.webdriver) { return; }
+  var internal = /(^|;\s*)_internal_lane=1(;|$)/.test(document.cookie);
+  if (!internal && /[?&]internal=1(&|$)/.test(window.location.search)) {
+    document.cookie = "_internal_lane=1; path=/; max-age=31536000; SameSite=Lax";
+    internal = true;
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  var cfg = {allow_google_signals: false, allow_ad_personalization_signals: false, ads_data_redaction: true, url_passthrough: false};
+  if (internal) { cfg.traffic_type = "internal"; }
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=G-69XSR9GTZT";
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-69XSR9GTZT', cfg);
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribution Margin Worked Example: The 500-Unit Statement</title>
+<meta name="description" content="A contribution margin income statement at 500 units: $20,000 of sales, $7,500 of contribution, a 37.5% ratio, and what a $1 price or cost change does.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ameticapital.com/guides/contribution-margin-worked-example/">
+<meta property="og:title" content="Contribution margin worked example">
+<meta property="og:description" content="A contribution margin income statement at 500 units: $20,000 of sales, $7,500 of contribution, a 37.5% ratio, and what a $1 price or cost change does.">
+<meta property="og:site_name" content="ameticapital.com">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ameticapital.com/guides/contribution-margin-worked-example/">
+<meta property="og:image" content="https://ameticapital.com/og/guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ameticapital.com — break-even and contribution margin worksheets">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ameticapital.com/og/guides.png">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="google-adsense-account" content="ca-pub-1674920720380822">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1674920720380822" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ameticapital.com/guides/contribution-margin-worked-example/#article","headline":"Contribution margin worked example: the 500-unit statement","description":"A contribution margin income statement at 500 units: $20,000 of sales, $7,500 of contribution, a 37.5% ratio, and what a $1 price or cost change does.","url":"https://ameticapital.com/guides/contribution-margin-worked-example/","mainEntityOfPage":"https://ameticapital.com/guides/contribution-margin-worked-example/","inLanguage":"en","author":{"@type":"Organization","name":"Ameti Capital","url":"https://ameticapital.com/about/"},"publisher":{"@type":"Organization","name":"Ameti Capital","url":"https://ameticapital.com/"},"dateModified":"2026-12-28","datePublished":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ameticapital.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ameticapital.com/guides/"},{"@type":"ListItem","position":3,"name":"Contribution margin worked example","item":"https://ameticapital.com/guides/contribution-margin-worked-example/"}]}]}</script>
+</head>
+<body data-motion="settle">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="/">
+      <img class="site-brand__mark" src="/favicon.svg" alt="" width="28" height="28" decoding="sync">
+      <span class="site-brand__name">Ameti Capital</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="/tools/">Calculators</a></li>
+        <li><a class="site-nav__link is-section-active" href="/guides/" aria-current="page">Guides</a></li>
+        <li><a class="site-nav__link" href="/business-capital">Business Capital</a></li>
+        <li><a class="site-nav__link" href="/about/">About</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__cta">
+      <a class="btn-utility" href="/tools/break-even/">Break-Even Tool</a>
+    </div>
+    <details class="nav-drawer">
+      <summary class="nav-drawer__toggle">
+        <span class="nav-drawer__label-closed">Menu</span>
+        <span class="nav-drawer__label-open">Close</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <path class="icon-bars" d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path class="icon-close" d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <nav class="nav-drawer__panel" aria-label="Mobile Primary">
+        <ul class="nav-drawer__list">
+          <li><a href="/tools/">Calculators</a></li>
+          <li><a href="/tools/break-even/" class="nav-drawer__sub">Break-Even Calculator</a></li>
+          <li><a href="/tools/contribution-margin/" class="nav-drawer__sub">Contribution Margin Calculator</a></li>
+          <li><a href="/tools/loan-cost/" class="nav-drawer__sub">Loan Cost Calculator</a></li>
+          <li><a href="/tools/debt-service-coverage/" class="nav-drawer__sub">Debt Service Coverage Calculator</a></li>
+          <li><a href="/tools/working-capital/" class="nav-drawer__sub">Working Capital Calculator</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/business-capital">Business Capital</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Contribution margin worked example</span></nav>
+<div class="guide-frame"><details class="guide-toc-mobile"><summary>On this page</summary><ul><li><a href="#the-statement-at-500-units">The statement at 500 units</a></li><li><a href="#where-each-line-comes-from">Where each line comes from</a></li><li><a href="#the-ratio-derived-two-ways">The ratio, derived two ways</a></li><li><a href="#what-a-1-move-does">What a $1 move does</a></li><li><a href="#reading-the-statement">Reading the statement</a></li><li><a href="#sources-for-definitions">Sources for definitions</a></li><li><a href="#keep-working-through-the-question">Keep working through the question</a></li></ul></details>
+<article class="prose">
+<h1>Contribution margin worked example: the 500-unit statement</h1>
+<p class="lead">The running example — a $40 price, $25 of variable cost per unit and $5,000 of fixed costs — read as a contribution-format income statement at a volume of 500 units. Every line is built from the one before it, and the 37.50% contribution margin ratio is derived twice, from the per-unit figures and from the totals, to show why the two routes always agree.</p>
+<h2 id="the-statement-at-500-units">The statement at 500 units</h2>
+<table>
+<thead><tr><th scope="col">Line</th><th scope="col">Total</th><th scope="col">Per unit</th><th scope="col">% of sales</th></tr></thead>
+<tbody>
+<tr><td>Sales</td><td>$20,000</td><td>$40</td><td>100%</td></tr>
+<tr><td>Variable costs</td><td>$12,500</td><td>$25</td><td>62.5%</td></tr>
+<tr><td><strong>Contribution margin</strong></td><td><strong>$7,500</strong></td><td><strong>$15</strong></td><td><strong>37.5%</strong></td></tr>
+<tr><td>Fixed costs</td><td>$5,000</td><td></td><td></td></tr>
+<tr><td><strong>Operating income</strong></td><td><strong>$2,500</strong></td><td></td><td>12.5%</td></tr>
+</tbody>
+</table>
+<p>Fixed costs have no per-unit figure in this statement: they are $5,000 in total whatever the volume, so a per-unit amount would change with every volume you picked. That is exactly the difference between the variable lines, which scale with units, and the fixed line, which does not.</p>
+<h2 id="where-each-line-comes-from">Where each line comes from</h2>
+<ol>
+<li><strong>Sales</strong> = 500 units × $40 = $20,000.</li>
+<li><strong>Variable costs</strong> = 500 units × $25 = $12,500.</li>
+<li><strong>Contribution margin</strong> = $20,000 − $12,500 = $7,500 — what the period's sales contribute toward fixed costs and then profit.</li>
+<li><strong>Fixed costs</strong> = $5,000, entered as a total for the period; they do not come from the unit figures.</li>
+<li><strong>Operating income</strong> = $7,500 − $5,000 = $2,500.</li>
+</ol>
+<p>The <a href="/tools/contribution-margin/">contribution margin calculator</a> produces this same statement from the inputs; the <a href="/guides/contribution-margin/">contribution margin guide</a> explains the three forms — per unit, total and ratio — that the statement moves between.</p>
+<h2 id="the-ratio-derived-two-ways">The ratio, derived two ways</h2>
+<div class="formula-box" role="region" aria-label="Contribution margin ratio derived two ways">
+  From the per-unit figures: $15 ÷ $40 = 37.50%<br>
+  From the statement totals: $7,500 ÷ $20,000 = 37.50%
+</div>
+<p>The two derivations must agree, because the totals are just the per-unit figures multiplied by the same 500 units: ($15 × 500) ÷ ($40 × 500) = $15 ÷ $40. The volume cancels. That is why the ratio is the form to use when volume is unknown or mixed — it survives the trip between one unit and the whole period unchanged. Its complement, the variable cost ratio, is $25 ÷ $40 = 62.5% (equivalently $12,500 ÷ $20,000), and the two ratios sum to 100%.</p>
+<h2 id="what-a-1-move-does">What a $1 move does</h2>
+<p>Contribution margin moves one-for-one with price and against variable cost. Holding everything else at the statement's values, a $1 change in either input gives:</p>
+<table>
+<thead><tr><th scope="col">Scenario</th><th scope="col">Price</th><th scope="col">Variable cost / unit</th><th scope="col">Contribution / unit</th><th scope="col">Contribution ratio</th></tr></thead>
+<tbody>
+<tr><td>Base run</td><td>$40</td><td>$25</td><td>$15</td><td>37.50%</td></tr>
+<tr><td>Price up $1</td><td>$41</td><td>$25</td><td>$16</td><td>39.02%</td></tr>
+<tr><td>Variable cost up $1</td><td>$40</td><td>$26</td><td>$14</td><td>35.00%</td></tr>
+</tbody>
+</table>
+<p>Note the asymmetry in the ratios: the $1 price rise lifts the ratio by about 1.5 points, while the $1 cost rise cuts it by 2.5 points, because the ratio divides by price — a price change moves the denominator as well as the numerator, a cost change moves only the numerator. At this statement's volume of 500 units, each $1 of contribution per unit is worth $500 across the period: the price rise would take contribution to $8,000 and operating income to $3,000; the cost rise would take contribution to $7,000 and operating income to $2,000.</p>
+<h2 id="reading-the-statement">Reading the statement</h2>
+<p>The statement's most useful number is the one it does not print: the distance from break-even. Contribution of $7,500 against $5,000 of fixed costs means the period ran $2,500 past the crossing point — in units, 500 sold against the 334 whole units needed, the run the <a href="/guides/break-even-worked-example/">break-even worked example</a> works through step by step. And because each further unit adds $15, the statement also prices small volume changes directly: 50 more units at the same inputs would add $750 of contribution and, fixed costs unchanged, $750 of operating income.</p>
+<section class="sources"><h2 id="sources-for-definitions">Sources for definitions</h2><ul><li><a href="https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin" rel="noopener">OpenStax, Managerial Accounting §3.1: Explain contribution margin</a></li><li><a href="https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars" rel="noopener">OpenStax, Managerial Accounting §3.2: Break-even point in units and dollars</a></li></ul><p>Definitions follow standard managerial-accounting usage as presented in the sources above. All dollar figures on this page are our own illustrative arithmetic.</p></section>
+<p class="disclaimer-callout">Educational arithmetic only. Results do not set prices, forecast sales or establish suitability for any lending, investment or business decision. See <a href="/terms/">Use &amp; limitations</a>.</p>
+<section data-related><h2 id="keep-working-through-the-question">Keep working through the question</h2><ul><li><a href="/tools/contribution-margin/">Contribution margin calculator</a></li><li><a href="/guides/contribution-margin/">Contribution margin explained</a></li><li><a href="/guides/break-even-worked-example/">Break-even worked example</a></li><li><a href="/guides/">All guides</a></li></ul></section>
+</article><aside class="guide-rail" aria-label="On this page"><span class="plate-label">On this page</span><ul><li><a href="#the-statement-at-500-units">The statement at 500 units</a></li><li><a href="#where-each-line-comes-from">Where each line comes from</a></li><li><a href="#the-ratio-derived-two-ways">The ratio, derived two ways</a></li><li><a href="#what-a-1-move-does">What a $1 move does</a></li><li><a href="#reading-the-statement">Reading the statement</a></li><li><a href="#sources-for-definitions">Sources for definitions</a></li><li><a href="#keep-working-through-the-question">Keep working through the question</a></li></ul></aside></div>
+<p class="note">Last reviewed November 28, 2026. Worked numbers on this page are illustrative arithmetic, not data about any real business.</p>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div>
+      <div class="site-footer__brand">
+        <img src="/favicon.svg" alt="" width="24" height="24">
+        <span class="site-footer__name">Ameti Capital</span>
+      </div>
+      <p class="site-footer__domain">ameticapital.com</p>
+      <p>Break-even, contribution margin and business loan calculators with plain guides. Information only: not a lender, loan broker, CPA or financial advisor.</p>
+    </div>
+    <div>
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="/tools/break-even/">Break-even</a></li>
+        <li><a href="/tools/contribution-margin/">Contribution margin</a></li>
+        <li><a href="/tools/loan-cost/">Business loan cost and factor rate</a></li>
+        <li><a href="/tools/debt-service-coverage/">Debt service coverage</a></li>
+        <li><a href="/tools/working-capital/">Working capital</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="/guides/contribution-margin/">Contribution margin</a></li>
+        <li><a href="/guides/fixed-vs-variable-costs/">Fixed vs variable costs</a></li>
+        <li><a href="/business-capital">Business capital</a></li>
+        <li><a href="/small-business-capital">Getting small business capital</a></li>
+        <li><a href="/business-funding-vs-alternatives">Loan, credit line or equity</a></li>
+        <li><a href="/guides/best-sba-loan-programs/">SBA loan types</a></li>
+        <li><a href="/guides/">All guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>About this site</h2>
+      <ul>
+        <li><a href="/about/">About and method</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__rail">
+    <span>Ameti Capital is an informational site operated by Ameti One LLC. Ads are served by Google AdSense; there are no affiliate links.</span>
+    <span>© 2026 Ameti One LLC</span>
+  </div>
+</footer>
+</body>
+</html>

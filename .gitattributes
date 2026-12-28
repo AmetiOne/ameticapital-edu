@@ -1,0 +1,6 @@
+# Left out of `git archive`, so they are never published with the site.
+README.md export-ignore
+checks/ export-ignore
+.gitattributes export-ignore
+.gitleaks.toml export-ignore
+.gitleaks-baseline.json export-ignore
