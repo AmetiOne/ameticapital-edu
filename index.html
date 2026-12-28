@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Google tag (gtag.js) - Pass 4 (2026-11-19): own property 565159904 (G-5EM8PQN10G) replaces the pooled ID; A5 config hardening; A8 production-hostname + webdriver gate; R-3 internal-traffic marking via the _internal_lane cookie (planted by ?internal=1). -->
+<!-- Google Analytics -->
 <script>
 (function () {
   var host = window.location.hostname;
@@ -19,10 +19,10 @@
   if (internal) { cfg.traffic_type = "internal"; }
   var s = document.createElement("script");
   s.async = true;
-  s.src = "https://www.googletagmanager.com/gtag/js?id=G-5EM8PQN10G";
+  s.src = "https://www.googletagmanager.com/gtag/js?id=G-69XSR9GTZT";
   document.head.appendChild(s);
   gtag('js', new Date());
-  gtag('config', 'G-5EM8PQN10G', cfg);
+  gtag('config', 'G-69XSR9GTZT', cfg);
 })();
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -44,18 +44,52 @@
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="google-adsense-account" content="ca-pub-1674920720380822">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1674920720380822" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ameticapital.com/#website","name":"ameticapital.com","url":"https://ameticapital.com/","inLanguage":"en","publisher":{"@id":"https://ameticapital.com/#org"}},{"@type":"Organization","@id":"https://ameticapital.com/#org","name":"Ameti One LLC","url":"https://ameticapital.com/"},{"@type":"WebPage","@id":"https://ameticapital.com/#webpage","url":"https://ameticapital.com/","name":"Break-Even & Contribution Margin Worksheets | ameticapital","description":"Free educational worksheets for break-even units, break-even revenue, contribution margin and fixed vs variable costs, with visible formulas and worked numbers.","isPartOf":{"@id":"https://ameticapital.com/#website"},"dateModified":"2026-10-04"}]}</script>
 </head>
-<body>
+<body data-motion="settle">
 <a class="skip" href="#main">Skip to content</a>
-<header>
-  <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="12" fill="#3d5650"/><line x1="12" y1="33.3" x2="52" y2="22.4" stroke="#e8c07a" stroke-width="5" stroke-linecap="round"/><line x1="12" y1="52" x2="52" y2="12" stroke="#f6f7f4" stroke-width="5" stroke-linecap="round"/><circle cx="37" cy="27" r="4.6" fill="#b07a2a" stroke="#f6f7f4" stroke-width="1.6"/></svg>ameticapital.com<span class="brand-sub">Educational business arithmetic</span></a>
-  <nav aria-label="Main">
-    <a href="/tools/">Calculators</a>
-    <a href="/guides/">Guides</a>
-    <a href="/about/">About</a>
-  </nav>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="/">
+      <img class="site-brand__mark" src="/assets/ameticapital-crossing-mark.svg" alt="" width="28" height="28" decoding="sync">
+      <span class="site-brand__name">Ameti Capital</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="/tools/">Calculators</a></li>
+        <li><a class="site-nav__link" href="/guides/">Guides</a></li>
+        <li><a class="site-nav__link" href="/business-capital">Business Capital</a></li>
+        <li><a class="site-nav__link" href="/about/">About</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__cta">
+      <a class="btn-utility" href="/tools/break-even/">Break-Even Tool</a>
+    </div>
+    <details class="nav-drawer">
+      <summary class="nav-drawer__toggle">
+        <span class="nav-drawer__label-closed">Menu</span>
+        <span class="nav-drawer__label-open">Close</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <path class="icon-bars" d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path class="icon-close" d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <nav class="nav-drawer__panel" aria-label="Mobile Primary">
+        <ul class="nav-drawer__list">
+          <li><a href="/tools/">Calculators</a></li>
+          <li><a href="/tools/break-even/" class="nav-drawer__sub">Break-Even Calculator</a></li>
+          <li><a href="/tools/contribution-margin/" class="nav-drawer__sub">Contribution Margin Calculator</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/business-capital">Business Capital</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
 </header>
 <main id="main">
 <section class="hero">
@@ -64,17 +98,24 @@
   <p class="lead">Calculators and plain-language guides for break-even analysis, contribution margin and cost behavior. Every formula is visible, every example is labeled as illustrative, and your inputs never leave the browser.</p>
   <a class="button" href="/tools/break-even/">Open the break-even calculator →</a>
 </section>
+<figure class="sig-plate" aria-label="The crossing point, worked">
+  <span class="plate-label">The crossing point, worked — specimen run</span>
+  <p class="plate-line">Fixed costs <span class="num">$5,000</span> · Price <span class="num">$40</span> · Variable cost <span class="num">$25</span></p>
+  <p class="plate-line">Each unit contributes <span class="num">$15.00</span> — so volume covers the fixed costs at <span class="num">334</span> whole units (<span class="num">$13,333.33</span> of revenue, exactly 333⅓ units).</p>
+  <p class="plate-note">The same pre-filled values the break-even calculator opens with — <a href="/tools/break-even/">run them yourself</a>.</p>
+</figure>
+
 <div class="facts">
   <span>Visible formulas &amp; assumptions</span>
   <span>Inputs stay in your browser</span>
-  <span>No sign-up, no ads</span>
+  <span>No sign-up</span>
 </div>
 <section>
   <h2>Start with the question you have</h2>
   <div class="cards">
     <a class="card" href="/tools/break-even/"><span>CALCULATOR</span><h3>Break-even calculator</h3><p>Units and revenue needed for contribution to cover fixed costs, plus units for a target profit.</p><span>Open the tool →</span></a>
     <a class="card" href="/tools/contribution-margin/"><span>CALCULATOR</span><h3>Contribution margin calculator</h3><p>Contribution per unit, total contribution, contribution margin ratio and operating income.</p><span>Open the tool →</span></a>
-    <a class="card" href="/guides/contribution-margin/"><span>GUIDE</span><h3>Contribution margin explained</h3><p>Per-unit, total and ratio forms, the contribution-format income statement and common mistakes.</p><span>Read the guide →</span></a>
+    <a class="card" href="/small-business-capital"><span>CAPITAL</span><h3>Small business capital</h3><p>What business capital is, where it comes from, how lenders review you, and how to compare the true cost — the complete guide.</p><span>Read the guide →</span></a><a class="card" href="/guides/contribution-margin/"><span>GUIDE</span><h3>Contribution margin explained</h3><p>Per-unit, total and ratio forms, the contribution-format income statement and common mistakes.</p><span>Read the guide →</span></a>
     <a class="card" href="/guides/break-even-units-vs-revenue/"><span>GUIDE</span><h3>Break-even in units vs revenue</h3><p>When to count units, when to use sales dollars, and how a sales mix changes the answer.</p><span>Read the guide →</span></a>
     <a class="card" href="/guides/fixed-vs-variable-costs/"><span>GUIDE</span><h3>Fixed vs variable costs</h3><p>Classify costs, split mixed costs with the high-low method and respect the relevant range.</p><span>Read the guide →</span></a>
     <a class="card" href="/guides/target-profit-margin-of-safety/"><span>GUIDE</span><h3>Target profit &amp; margin of safety</h3><p>Volume for a profit goal, the cushion above break-even and what operating leverage means.</p><span>Read the guide →</span></a>
@@ -119,18 +160,51 @@
   <p>Definitions follow standard managerial-accounting usage; each guide links its sources, such as the free OpenStax <em>Principles of Accounting, Volume 2: Managerial Accounting</em> textbook. Read <a href="/about/">how these resources are prepared</a> or browse <a href="/guides/">all guides</a> and <a href="/tools/">all calculators</a>.</p>
 </section>
 </main>
-<footer>
-  <strong>ameticapital.com</strong>
-  <p>Break-even, contribution margin and cost-behavior arithmetic. Educational only, not investment, capital advisory, succession or M&amp;A services.</p>
-  <nav aria-label="Footer">
-    <a href="/tools/">Calculators</a>
-    <a href="/guides/">Guides</a>
-    <a href="/about/">About &amp; method</a>
-    <a href="/contact/">Contact</a>
-    <a href="/privacy/">Privacy</a>
-    <a href="/terms/">Use &amp; limitations</a>
-  </nav>
-  <p>© 2026 Ameti One LLC. Examples are illustrative. No advertising or affiliate tracking is active on this site. Margin and markup worksheets live on the separate sibling site <a href="https://ameti.capital/">ameti.capital</a>.</p>
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div>
+      <div class="site-footer__brand">
+        <img src="/favicon.svg" alt="" width="24" height="24">
+        <span class="site-footer__name">Ameti Capital</span>
+      </div>
+      <p class="site-footer__domain">ameticapital.com</p>
+      <p>Small-business unit-economics calculators, margin guides, and capital structure reference. Informational only — not a lender, loan broker, CPA, or financial advisor.</p>
+    </div>
+    <div>
+      <h3>Calculators &amp; Capital</h3>
+      <ul>
+        <li><a href="/tools/">Calculators</a></li>
+        <li><a href="/tools/break-even/">Break-Even Calculator</a></li>
+        <li><a href="/tools/contribution-margin/">Contribution Margin Calculator</a></li>
+        <li><a href="/business-capital">Business Capital</a></li>
+        <li><a href="/small-business-capital">Small Business Capital</a></li>
+        <li><a href="/business-funding-vs-alternatives">Business Funding vs Alternatives</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Core Guides</h3>
+      <ul>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/guides/contribution-margin/">Contribution Margin</a></li>
+        <li><a href="/guides/break-even-units-vs-revenue/">Break-Even Units vs Revenue</a></li>
+        <li><a href="/guides/fixed-vs-variable-costs/">Fixed vs Variable Costs</a></li>
+        <li><a href="/guides/best-sba-loan-programs/">Best SBA Loan Programs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Property &amp; Legal</h3>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__rail">
+    <span>Ameti Capital is an informational finance reference property operated by Ameti One LLC.</span>
+    <span>© 2026 Ameti One LLC</span>
+  </div>
 </footer>
 </body>
 </html>

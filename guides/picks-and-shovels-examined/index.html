@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics -->
+<script>
+(function () {
+  var host = window.location.hostname;
+  if ((host !== "ameticapital.com" && host !== "www.ameticapital.com") || navigator.webdriver) { return; }
+  var internal = /(^|;\s*)_internal_lane=1(;|$)/.test(document.cookie);
+  if (!internal && /[?&]internal=1(&|$)/.test(window.location.search)) {
+    document.cookie = "_internal_lane=1; path=/; max-age=31536000; SameSite=Lax";
+    internal = true;
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  var cfg = {allow_google_signals: false, allow_ad_personalization_signals: false, ads_data_redaction: true, url_passthrough: false};
+  if (internal) { cfg.traffic_type = "internal"; }
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=G-69XSR9GTZT";
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-69XSR9GTZT', cfg);
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Picks and Shovels, Examined: Telling a Real Bottleneck Business From a Story Stock</title>
+<meta name="description" content="Five tests for any 'picks and shovels' claim: announced vs operating capacity, queue completion rates, lead times, who has committed to pay, and what the price already assumes — worked on the AI power bottleneck. Education only, not investment advice.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ameticapital.com/guides/picks-and-shovels-examined/">
+<meta property="og:title" content="Picks and shovels, examined: five tests for bottleneck claims">
+<meta property="og:description" content="Five tests for any 'picks and shovels' claim: announced vs operating capacity, queue completion rates, lead times, who has committed to pay, and what the price already assumes — worked on the AI power bottleneck. Education only, not investment advice.">
+<meta property="og:site_name" content="ameticapital.com">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ameticapital.com/guides/picks-and-shovels-examined/">
+<meta property="og:image" content="https://ameticapital.com/og/guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ameticapital.com — break-even and contribution margin worksheets">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ameticapital.com/og/guides.png">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="google-adsense-account" content="ca-pub-1674920720380822">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1674920720380822" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ameticapital.com/guides/picks-and-shovels-examined/#article","headline":"Picks and shovels, examined: five tests for bottleneck claims","description":"Five tests for any 'picks and shovels' claim: announced vs operating capacity, queue completion rates, lead times, who has committed to pay, and what the price already assumes — worked on the AI power bottleneck. Education only, not investment advice.","url":"https://ameticapital.com/guides/picks-and-shovels-examined/","mainEntityOfPage":"https://ameticapital.com/guides/picks-and-shovels-examined/","inLanguage":"en","author":{"@type":"Organization","name":"Ameti Capital","url":"https://ameticapital.com/about/"},"publisher":{"@type":"Organization","name":"Ameti One LLC","url":"https://ameticapital.com/"},"dateModified":"2026-12-12"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ameticapital.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ameticapital.com/guides/"},{"@type":"ListItem","position":3,"name":"Picks and shovels, examined","item":"https://ameticapital.com/guides/picks-and-shovels-examined/"}]},{"@type":"FAQPage","@id":"https://ameticapital.com/guides/picks-and-shovels-examined/#faq","mainEntity":[{"@type":"Question","name":"What is a \"story stock\"?","acceptedAnswer":{"@type":"Answer","text":"A company whose share price is carried mainly by association with a popular theme rather than by contracted revenue from it. The tests on this page are designed to separate the two: a story stock fails test 4 (no contract carries the money) and usually test 1 (its demand is announced, not operating)."}},{"@type":"Question","name":"Does passing all five tests make a company a good investment?","acceptedAnswer":{"@type":"Answer","text":"No — and this page does not evaluate investments. The tests examine whether a bottleneck claim is real and whether a business is genuinely connected to it. Price, timing, risk and suitability are separate questions that this site does not cover; see the scope statement on the homepage. Nothing here is a recommendation."}},{"@type":"Question","name":"Why do bottleneck pitches spread so easily?","acceptedAnswer":{"@type":"Answer","text":"Because the first half of the claim is often true. Power genuinely is a constraint on the AI build-out — the lead times and the signed 20-year contracts prove that much. The pitch fails, when it fails, in the second half: assuming that a real bottleneck automatically means real profits for every company named near it, at any price."}}]}]}</script>
+</head>
+<body data-motion="settle">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="/">
+      <img class="site-brand__mark" src="/assets/ameticapital-crossing-mark.svg" alt="" width="28" height="28" decoding="sync">
+      <span class="site-brand__name">Ameti Capital</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="/tools/">Calculators</a></li>
+        <li><a class="site-nav__link is-section-active" href="/guides/" aria-current="page">Guides</a></li>
+        <li><a class="site-nav__link" href="/business-capital">Business Capital</a></li>
+        <li><a class="site-nav__link" href="/about/">About</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__cta">
+      <a class="btn-utility" href="/tools/break-even/">Break-Even Tool</a>
+    </div>
+    <details class="nav-drawer">
+      <summary class="nav-drawer__toggle">
+        <span class="nav-drawer__label-closed">Menu</span>
+        <span class="nav-drawer__label-open">Close</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <path class="icon-bars" d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path class="icon-close" d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <nav class="nav-drawer__panel" aria-label="Mobile Primary">
+        <ul class="nav-drawer__list">
+          <li><a href="/tools/">Calculators</a></li>
+          <li><a href="/tools/break-even/" class="nav-drawer__sub">Break-Even Calculator</a></li>
+          <li><a href="/tools/contribution-margin/" class="nav-drawer__sub">Contribution Margin Calculator</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/business-capital">Business Capital</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Picks and shovels, examined</span></nav>
+<div class="guide-frame"><details class="guide-toc-mobile"><summary>On this page</summary><ul><li><a href="#test-1-announced-vs-operating">Test 1: announced, or operating?</a></li><li><a href="#test-2-queue-arithmetic">Test 2: run the queue arithmetic</a></li><li><a href="#test-3-lead-times">Test 3: are the lead times real?</a></li><li><a href="#test-4-who-pays">Test 4: who has actually committed to pay?</a></li><li><a href="#test-5-what-the-price-assumes">Test 5: what does the price already assume?</a></li><li><a href="#the-framework-in-one-table">The framework in one table</a></li><li><a href="#sources">Sources</a></li><li><a href="#keep-working-through-the-question">Keep working through the question</a></li></ul></details>
+<article class="prose">
+<h1>Picks and shovels, examined: how to tell a real bottleneck business from a story stock</h1>
+<p class="lead">Every gold rush produces the same pitch: do not chase the miners, buy the companies selling picks and shovels. In the AI build-out, the pitch points at power and cooling equipment, turbines, grid contractors and uranium — the suppliers behind the data centres. The pitch is not always wrong. But it is a claim, and claims can be examined. This page sets out five tests for examining one, using the AI power bottleneck as the worked example. It is a reading framework only: it recommends nothing, and naming a company as an example of a segment is not an opinion about its shares.</p>
+<h2 id="test-1-announced-vs-operating">Test 1: announced, or operating?</h2>
+<p>The first test separates press releases from physics. By October 2026, more than <strong>115 GW of on-site gas generation had been announced</strong> for US data centres across more than 100 projects. Of that, <strong>only 4.9 GW was actually operating</strong> and <strong>15.8 GW was under construction</strong>. The announced number is more than five times the operating-plus-building number. That gap is not a scandal — projects take years — but it is the single most reliable discount to apply to any bottleneck story: a large share of what is announced in a boom is delayed, resized or never built. A business selling into <em>operating</em> projects has revenue; a business selling into announcements has a narrative.</p>
+<h2 id="test-2-queue-arithmetic">Test 2: run the queue arithmetic</h2>
+<p>Bottleneck stories love queue numbers, and queues overstate themselves. Berkeley Lab's <em>Queued Up</em> research found that historically only about <strong>13% of generation and storage projects in the US interconnection queue reach operation</strong> — developers file multiple requests for the same project, and many filings are speculative. When a claim rests on a queue (of grid connections, of turbine slots, of anything), the examined version of the claim multiplies by the historical completion rate before drawing conclusions. The companion guide works this through on <a href="/guides/backlog-explained/">GE Vernova's 122 GW figure</a>, where the same discipline — firm orders versus reservations — halves the headline before analysis even starts.</p>
+<h2 id="test-3-lead-times">Test 3: are the lead times real?</h2>
+<p>A genuine bottleneck has a measurable symptom: waiting. Turbine production slots sold for delivery in 2032, and transformer lead times repeatedly cited at <strong>2 to 5 years</strong>, are what a real constraint looks like — customers paying years early to secure scarce capacity. A claimed bottleneck with no queue, no lead-time stretch and no price pressure is usually a marketing category rather than a constraint. Ask what the waiting time is, who is waiting, and what they pay to wait less. If none of those questions has an answer, the bottleneck is a story.</p>
+<h2 id="test-4-who-pays">Test 4: who has actually committed to pay?</h2>
+<p>Follow the contracts, not the commentary. The strongest evidence in the whole AI-power theme is not any forecast — it is the <a href="/guides/what-is-a-power-purchase-agreement/">20-year power purchase agreements</a> that technology companies have signed with plant owners, the firm portion of manufacturers' backlogs, and regulated utilities reporting signed large-load contracts in their filings. Committed money has a paper trail: contracts, filings, order books. A bottleneck business worth the name can point to the specific instrument — a PPA, a firm order, a regulated rate case — through which the bottleneck reaches it as revenue. A story stock can usually point only to the theme.</p>
+<h2 id="test-5-what-the-price-assumes">Test 5: what does the price already assume?</h2>
+<p>The final test is the one the pitch never mentions. By October 2026, after roughly three years of the trade, several grid-equipment names sat near <strong>five-year valuation highs</strong> — the market had already paid for a great deal of bottleneck. And the theme's volatility is documented: on <strong>4 December 2026</strong>, the power names sold off together on doubts about AI demand. None of that makes any particular company cheap or expensive — this page makes no such judgement. It means the question "is this a real bottleneck?" and the question "is this business's success already fully priced in?" are separate questions, and a pitch that answers only the first has done half the work.</p>
+<h2 id="the-framework-in-one-table">The framework in one table</h2>
+<table>
+<thead><tr><th scope="col">Test</th><th scope="col">Question to ask</th><th scope="col">Evidence that passes</th></tr></thead>
+<tbody>
+<tr><td>1. Announced vs operating</td><td>How much of the demand is built and running?</td><td>Operating and under-construction figures, not announcement totals</td></tr>
+<tr><td>2. Queue arithmetic</td><td>What fraction of this queue historically completes?</td><td>A completion rate applied to the headline number</td></tr>
+<tr><td>3. Lead times</td><td>Who is waiting, how long, at what cost?</td><td>Measured waits: slots years out, lead times in years</td></tr>
+<tr><td>4. Who pays</td><td>Which contract carries the money?</td><td>PPAs, firm backlog, signed service agreements in filings</td></tr>
+<tr><td>5. Price assumptions</td><td>What success is already priced in?</td><td>Valuation read against the evidence, not against the story</td></tr>
+</tbody>
+</table>
+<p>The segments the pitch usually names — data-centre power and cooling (Vertiv and Eaton are the recurring examples), turbines and grid equipment (GE Vernova, Siemens Energy), nuclear and independent power producers (Constellation, Vistra), grid construction (Quanta Services), and at the speculative end uranium and small reactors (Cameco, Oklo, NuScale) — can each be run through the same five tests. The tests do not care which segment is fashionable this quarter. That is what makes them a framework rather than a tip.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>What is a "story stock"?</h3>
+<p>A company whose share price is carried mainly by association with a popular theme rather than by contracted revenue from it. The tests on this page are designed to separate the two: a story stock fails test 4 (no contract carries the money) and usually test 1 (its demand is announced, not operating).</p>
+<h3>Does passing all five tests make a company a good investment?</h3>
+<p>No — and this page does not evaluate investments. The tests examine whether a bottleneck claim is real and whether a business is genuinely connected to it. Price, timing, risk and suitability are separate questions that this site does not cover; see the scope statement on the homepage. Nothing here is a recommendation.</p>
+<h3>Why do bottleneck pitches spread so easily?</h3>
+<p>Because the first half of the claim is often true. Power genuinely is a constraint on the AI build-out — the lead times and the signed 20-year contracts prove that much. The pitch fails, when it fails, in the second half: assuming that a real bottleneck automatically means real profits for every company named near it, at any price.</p>
+<section class="sources"><h2 id="sources">Sources</h2><ul><li>Cleanview data via MIT Technology Review (October 2026): more than 115 GW of on-site gas generation announced for US data centres across 100+ projects; 4.9 GW operating and 15.8 GW under construction.</li><li>Berkeley Lab, <em>Queued Up</em> (2026 edition): historically about 13% of queued generation and storage projects reach operation; transformer lead times of 2–5 years cited as a gating item.</li><li>October 2026 valuation coverage of AI power names (five-year valuation highs for grid-equipment names) and market reporting of the 4 December 2026 group selloff on AI-demand doubts.</li></ul><p>All figures are as compiled in the estate research read "AI's bottleneck isn't chips anymore — it's power" (December 2026), §2 and §3. This page adds no estimates of its own.</p></section>
+<p class="disclaimer-callout">Educational content only. Nothing on this page is investment advice, a recommendation, or an offer to buy or sell any security. Figures are drawn from the dated sources cited in the sources section. See <a href="/terms/">Use &amp; limitations</a>.</p>
+<section data-related><h2 id="keep-working-through-the-question">Keep working through the question</h2><ul><li><a href="/guides/how-to-read-an-earnings-headline/">How to read an earnings headline</a></li><li><a href="/guides/backlog-explained/">Backlog, explained: firm orders, slot reservations and guidance</a></li><li><a href="/guides/what-is-a-power-purchase-agreement/">What is a power purchase agreement (PPA)?</a></li><li><a href="/guides/best-small-business-financial-metrics/">Best small business financial metrics</a></li><li><a href="/guides/">All guides</a></li></ul></section>
+</article><aside class="guide-rail" aria-label="On this page"><span class="plate-label">On this page</span><ul><li><a href="#test-1-announced-vs-operating">Test 1: announced, or operating?</a></li><li><a href="#test-2-queue-arithmetic">Test 2: run the queue arithmetic</a></li><li><a href="#test-3-lead-times">Test 3: are the lead times real?</a></li><li><a href="#test-4-who-pays">Test 4: who has actually committed to pay?</a></li><li><a href="#test-5-what-the-price-assumes">Test 5: what does the price already assume?</a></li><li><a href="#the-framework-in-one-table">The framework in one table</a></li><li><a href="#sources">Sources</a></li><li><a href="#keep-working-through-the-question">Keep working through the question</a></li></ul></aside></div>
+<p class="note">Last reviewed December 12, 2026. Figures are drawn from the dated disclosures cited in the sources section, and derived arithmetic is labelled where it appears.</p>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div>
+      <div class="site-footer__brand">
+        <img src="/favicon.svg" alt="" width="24" height="24">
+        <span class="site-footer__name">Ameti Capital</span>
+      </div>
+      <p class="site-footer__domain">ameticapital.com</p>
+      <p>Small-business unit-economics calculators, margin guides, and capital structure reference. Informational only — not a lender, loan broker, CPA, or financial advisor.</p>
+    </div>
+    <div>
+      <h3>Calculators &amp; Capital</h3>
+      <ul>
+        <li><a href="/tools/">Calculators</a></li>
+        <li><a href="/tools/break-even/">Break-Even Calculator</a></li>
+        <li><a href="/tools/contribution-margin/">Contribution Margin Calculator</a></li>
+        <li><a href="/business-capital">Business Capital</a></li>
+        <li><a href="/small-business-capital">Small Business Capital</a></li>
+        <li><a href="/business-funding-vs-alternatives">Business Funding vs Alternatives</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Core Guides</h3>
+      <ul>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/guides/contribution-margin/">Contribution Margin</a></li>
+        <li><a href="/guides/break-even-units-vs-revenue/">Break-Even Units vs Revenue</a></li>
+        <li><a href="/guides/fixed-vs-variable-costs/">Fixed vs Variable Costs</a></li>
+        <li><a href="/guides/best-sba-loan-programs/">Best SBA Loan Programs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Property &amp; Legal</h3>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__rail">
+    <span>Ameti Capital is an informational finance reference property operated by Ameti One LLC.</span>
+    <span>© 2026 Ameti One LLC</span>
+  </div>
+</footer>
+</body>
+</html>
