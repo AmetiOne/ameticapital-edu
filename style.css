@@ -22,6 +22,8 @@ a { color: var(--brand); text-underline-offset: 4px; }
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
+select:focus-visible,
+summary:focus-visible,
 textarea:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 4px;
@@ -124,7 +126,7 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
 }
 .fields-3 { grid-template-columns: 1fr 1fr 1fr; }
 label { font-size: 14px; font-weight: 650; }
-input, textarea {
+input, select, textarea {
   display: block;
   width: 100%;
   font: inherit;
@@ -259,12 +261,7 @@ figure.schematic figcaption { font-size: 14px; color: var(--muted); margin-top: 
 .schematic .s-label { font: 600 13px system-ui, sans-serif; fill: var(--ink); }
 .schematic .s-region { font: 600 12.5px system-ui, sans-serif; fill: var(--muted); }
 .schematic .s-note { font: 12px system-ui, sans-serif; fill: var(--muted); }
-.capture { margin: 34px 0 8px; padding: 24px 26px; border: 1px solid var(--line); border-radius: 12px; background: white; }
-.capture h2 { margin-top: 0; }
-.capture-form { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; }
-.capture-form label { flex: 1 1 260px; }
 @media print {
-  .capture { display: none !important; }
   .viz, .be-chart, figure.schematic { break-inside: avoid; }
 }
 
@@ -516,3 +513,23 @@ table.schedule tr.be-row{background:var(--surface-sunken,#E7EFDB);font-weight:60
 .doc-ledger dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted,#55624A)}
 .doc-ledger dd{margin:2px 0 0;font-weight:600}
 .sig-plate.readiness{margin-top:26px}
+
+/* 2026-12-28: padding and labels for the example plates, wide tables, button row */
+.sig-plate { padding: 16px 20px; }
+.sig-plate .plate-line { margin: 8px 0; }
+.sig-plate .plate-note { margin: 10px 0 0; }
+.plate-label { color: var(--ink-secondary); font-size: 13px; }
+span.plate-label { display: inline-block; margin-bottom: 2px; }
+.equation-plate .plate-line { margin: 0; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero { padding: 52px 0 36px; }
+a.button.secondary { background: transparent; color: var(--accent-green); }
+.breadcrumbs { gap: 6px 10px; }
+.table-wrap { overflow-x: auto; margin: 18px 0 26px; }
+.prose .table-wrap table { display: table; margin: 0; }
+.table-wrap th, .table-wrap td { overflow-wrap: normal; }
+.fields { align-items: end; }
+.card h2, .card h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin: 10px 0; }
+.card span { font-size: 14px; }
+.scope-pill { letter-spacing: 0; font-size: 14px; font-weight: 500; }
+@media (max-width: 650px) { .hero { padding: 30px 0 24px; } .lead { font-size: 19px; } }
